@@ -29,13 +29,13 @@ type Story = StoryObj<typeof meta>;
 export const Primary: Story = {
   args: {
     primary: true,
-    label: 'Primary Button',
+    label: 'SOME CHANGESSSS',
   },
 };
 
 export const Secondary: Story = {
   args: {
-    label: 'This is a test',
+    label: 'TESTING COMMIT',
   },
 };
 
